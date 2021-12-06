@@ -1,0 +1,7 @@
+{
+    "port": "/dev/ttyACM0",
+    "configuration": "upload_method=UploadMethod",
+    "board": "OpenCR:OpenCR:OpenCR",
+    "programmer": "OpenCR:dfu_util",
+    "sketch": "examples/sample_farm_switch/sample_farm_switch.ino"
+}
