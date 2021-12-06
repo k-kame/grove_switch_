@@ -19,6 +19,9 @@ void setup(){
     for(int i=0; i<=10; i++){
         bar.setLed(i, LOW);
     }
+
+    pinMode(SW1, INPUT);
+    pinMode(SW2, INPUT);
 }
 
 void loop(){
@@ -28,7 +31,7 @@ void loop(){
         bar.setLed(SW1, LOW);
     }
 
-    if( digitalRead(SW2)==LOW ){
+    if( digitalRead(SW2)==HIGH ){
         bar.setLed(SW2, HIGH);
     }else{
         bar.setLed(SW2, LOW);
